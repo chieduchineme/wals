@@ -1,0 +1,13 @@
+[tool.poetry]
+name = "pulpo-inventory-cli"
+version = "0.1.0"
+description = "Pulpo Inventory automation scripts"
+
+[tool.poetry.dependencies]
+python = "^3.9"
+requests = "^2.28.0"
+PyJWT = "^2.6.0"
+python-dotenv = "^1.0.0"
+
+[tool.pytest.ini_options]
+minversion = "6.0"
